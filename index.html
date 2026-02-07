@@ -3,9 +3,10 @@
 
 <head>
   <meta charset="UTF-8" />
-  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>ВЕРБА</title>
+  <meta name="description" content="  Печатная продукция с индивидуальным дизайном в короткие сроки" />
+
   <link rel="stylesheet" href="css/main.css">
 
   <link rel="preload" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" as="style"
@@ -18,38 +19,6 @@
 <body>
 
 
-  <!-- SPRITES -->
-  <svg style="display: none;">
-
-    <symbol id="logo" viewBox="0 0 65 64">
-      <path fill="inherit" stroke="white" stroke-width=".339"
-        d="M30.628.99C39.303 6.688 34.351 32.057 30.628 26.496S21.952-4.707 30.628.99zM11.324 10.01c10.313-1.165 22.723 21.509 16.305 19.613s-26.619-18.559-16.305-19.613zM1.094 31.907c6.097-8.399 31.207-2.265 25.478 1.194S-5.003 40.307 1.094 31.907zM10.97 53.28c-1.716-10.236 20.26-23.845 18.71-17.334S12.686 63.516 10.97 53.28zM30.88 62.261c-7.934-6.692.01-31.289 3.043-25.324s2.858 31.016-3.043 25.324zM52.121 54.831c-10.375.3-20.85-23.33-14.612-20.905s24.987 21.505 14.612 20.905zM63.452 33.57c-6.83 7.815-31.284-.558-25.266-3.486s26.078-2.328 25.266 3.486zM57.563 15.045c-1.163 10.314-26.032 17.359-22.753 11.525s24.638-15.814 22.753-11.525z" />
-    </symbol>
-
-
-
-    <symbol id="icon-max" viewBox="0 0 23 22">
-      <path fill-rule="evenodd" clip-rule="evenodd"
-        d="M11.7471 21.9372C9.48994 21.9372 8.441 21.6207 6.6177 20.3544C5.46441 21.7789 1.81232 22.8922 1.65305 20.9876C1.65305 19.5578 1.32354 18.3496 0.950092 17.0306C0.505251 15.4056 0 13.596 0 10.9739C0 4.71138 5.34908 0 11.6867 0C18.0298 0 22.9999 4.94352 22.9999 11.0319C23.0212 17.0262 17.9867 21.9052 11.7471 21.9372ZM11.8405 5.41308C8.75403 5.26008 6.3486 7.31241 5.81588 10.5307C5.37653 13.195 6.15638 16.4397 6.8209 16.6086C7.13942 16.6824 7.94124 16.0599 8.441 15.5798C9.26737 16.1282 10.2297 16.4576 11.2309 16.5347C14.4289 16.6825 17.1615 14.3435 17.3763 11.2746C17.5013 8.1992 15.039 5.59435 11.8405 5.41836L11.8405 5.41308Z"
-        fill="inherit" />
-    </symbol>
-
-
-    <symbol id="icon-tg" viewBox="0 0 21 21">
-      <g clip-path="url(#clip0_1_86)">
-        <path
-          d="M19.2952 1.86278L0.690181 9.07439C-0.058518 9.41022 -0.311749 10.0828 0.50922 10.4478L5.28221 11.9724L16.8227 4.80331C17.4528 4.35324 18.0979 4.47326 17.5428 4.96835L7.63109 13.9891L7.31974 17.8067C7.60812 18.3961 8.13616 18.3989 8.47298 18.1059L11.2152 15.4978L15.9117 19.0328C17.0025 19.6819 17.596 19.263 17.8307 18.0733L20.9112 3.4114C21.2311 1.94694 20.6856 1.30168 19.2952 1.86278Z"
-          fill="inherit" />
-      </g>
-      <defs>
-        <clipPath id="clip0_1_86">
-          <rect width="21" height="21" fill="white" />
-        </clipPath>
-      </defs>
-    </symbol>
-  </svg>
-
-
   <!-- HEADER -->
   <header class="header" id="header">
     <div class="header__container u-container">
@@ -58,7 +27,7 @@
       <a href="./#header" class="logo">
         <div class="logo-icon">
           <svg width="65" height="64" fill="#fff">
-            <use href="#logo"></use>
+            <use href="public/images/common/sprites.svg#logo"></use>
           </svg>
         </div>
         <div>
@@ -115,14 +84,14 @@
             <li class="header__socials-item">
               <a href="./#header" class="header__socials-link header__socials-link--max" aria-label="MAX">
                 <svg width="23" height="22" fill="#fff">
-                  <use href="#icon-max"></use>
+                  <use href="public/images/common/sprites.svg#icon-max"></use>
                 </svg>
               </a>
             </li>
             <li class="header__socials-item">
               <a href="./#header" class="header__socials-link header__socials-link--tg" aria-label="Telegram">
                 <svg width="21" height="21" fill="#fff">
-                  <use href="#icon-tg"></use>
+                  <use href="public/images/common/sprites.svg#icon-tg"></use>
                 </svg>
               </a>
             </li>
@@ -156,7 +125,7 @@
         </div>
       </div>
 
-      <button type="button" class="header__open">
+      <button type="button" class="header__open" aria-label="Меню">
         <span></span>
         <span></span>
         <span></span>
@@ -195,14 +164,14 @@
           </a>
 
           <picture class="hero__image">
-            <img src="./public/images/hero/hero-img.webp" alt="Акция!" width="600" height="545" fetchpriority="high"
+            <img src="public/images/hero/hero-img.webp" alt="Акция!" width="600" height="545" fetchpriority="high"
               loading="eager" draggable="false">
           </picture>
 
           <picture class="hero__bg">
-            <source media="(max-width:719px )" srcset="./public/images/hero/hero-bg-mobile.svg">
-            <source media="(max-width:1199px )" srcset="./public/images/hero/hero-bg-tablet.svg">
-            <img src="./public/images/hero/hero-bg.svg" alt="" width="728" height="647" aria-hidden="true"
+            <source media="(max-width:719px )" srcset="public/images/hero/hero-bg-mobile.svg">
+            <source media="(max-width:1199px )" srcset="public/images/hero/hero-bg-tablet.svg">
+            <img src="public/images/hero/hero-bg.svg" alt="" width="728" height="647" aria-hidden="true"
               decoding="async">
           </picture>
 
@@ -221,7 +190,7 @@
             <div class="hero-service__text">
               <p class="hero-service__title">Листовки</p>
               <span class="hero-service__tag">Выгодно</span>
-              <a href="./#hero" class="hero-service__link">Заказать</a>
+              <a href="./pricing/index.html" target="_blank" class="hero-service__link">Заказать</a>
             </div>
           </li>
 
@@ -237,7 +206,7 @@
             <div class="hero-service__text">
               <p class="hero-service__title">Флаеры</p>
               <span class="hero-service__tag">Выгодно</span>
-              <a href="./#hero" class="hero-service__link">Заказать</a>
+              <a href="./pricing/index.html" target="_blank" class="hero-service__link">Заказать</a>
             </div>
           </li>
 
@@ -253,7 +222,7 @@
             <div class="hero-service__text">
               <p class="hero-service__title">Буклеты</p>
               <span class="hero-service__tag">Выгодно</span>
-              <a href="./#hero" class="hero-service__link">Заказать</a>
+              <a href="./pricing/index.html" target="_blank" class="hero-service__link">Заказать</a>
             </div>
           </li>
 
@@ -269,7 +238,7 @@
             <div class="hero-service__text">
               <p class="hero-service__title">Блокноты</p>
               <span class="hero-service__tag">Выгодно</span>
-              <a href="./#hero" class="hero-service__link">Заказать</a>
+              <a href="./pricing/index.html" target="_blank" class="hero-service__link">Заказать</a>
             </div>
           </li>
 
@@ -285,7 +254,7 @@
             <div class="hero-service__text">
               <p class="hero-service__title">Подарочные пакеты</p>
               <span class="hero-service__tag">Выгодно</span>
-              <a href="./#hero" class="hero-service__link">Заказать</a>
+              <a href="./pricing/index.html" target="_blank" class="hero-service__link">Заказать</a>
             </div>
           </li>
 
@@ -301,7 +270,7 @@
             <div class="hero-service__text">
               <p class="hero-service__title">Ручки</p>
               <span class="hero-service__tag">Выгодно</span>
-              <a href="./#hero" class="hero-service__link">Заказать</a>
+              <a href="./pricing/index.html" target="_blank" class="hero-service__link">Заказать</a>
             </div>
           </li>
 
@@ -333,13 +302,13 @@
           <li class="design-card">
             <div class="design-card__image">
               <picture class="design-card__image-img">
-                <img src="./public/images/design/pens.webp" alt="Ручки" width="306" height="250" loading="lazy"
+                <img src="public/images/design/pens.webp" alt="Ручки" width="306" height="250" loading="lazy"
                   draggable="false" decoding="async">
               </picture>
-              <img src="./public/images/design/pens-bg.svg" alt="" width="373" height="299"
-                class="design-card__image-bg" aria-hidden="true" loading="lazy" draggable="false" decoding="async">
+              <img src="public/images/design/pens-bg.svg" alt="" width="373" height="299" class="design-card__image-bg"
+                aria-hidden="true" loading="lazy" draggable="false" decoding="async">
               <picture class="design-card__image-icon">
-                <img src="./public/images/design/pens-icon.svg" alt="" width="38" height="38" aria-hidden="true"
+                <img src="public/images/design/pens-icon.svg" alt="" width="38" height="38" aria-hidden="true"
                   loading="lazy" draggable="false" decoding="async">
               </picture>
             </div>
@@ -351,13 +320,13 @@
           <li class="design-card">
             <div class="design-card__image">
               <picture class="design-card__image-img">
-                <img src="./public/images/design/calendar.webp" alt="Календарь" width="257" height="231" loading="lazy"
+                <img src="public/images/design/calendar.webp" alt="Календарь" width="257" height="231" loading="lazy"
                   draggable="false" decoding="async">
               </picture>
-              <img src="./public/images/design/calendar-bg.svg" alt="" width="287" height="301"
+              <img src="public/images/design/calendar-bg.svg" alt="" width="287" height="301"
                 class="design-card__image-bg" aria-hidden="true" loading="lazy" draggable="false" decoding="async">
               <picture class="design-card__image-icon">
-                <img src="./public/images/design/calendar-icon.svg" alt="" width="38" height="38" aria-hidden="true"
+                <img src="public/images/design/calendar-icon.svg" alt="" width="38" height="38" aria-hidden="true"
                   loading="lazy" draggable="false" decoding="async">
               </picture>
             </div>
@@ -369,13 +338,13 @@
           <li class="design-card">
             <div class="design-card__image">
               <picture class="design-card__image-img">
-                <img src="./public/images/design/magazine.webp" alt="Журналы" width="334" height="189" loading="lazy"
+                <img src="public/images/design/magazine.webp" alt="Журналы" width="334" height="189" loading="lazy"
                   draggable="false" decoding="async">
               </picture>
-              <img src="./public/images/design/magazine-bg.svg" alt="" width="228" height="301"
+              <img src="public/images/design/magazine-bg.svg" alt="" width="228" height="301"
                 class="design-card__image-bg" aria-hidden="true" loading="lazy" draggable="false" decoding="async">
               <picture class="design-card__image-icon">
-                <img src="./public/images/design/magazine-icon.svg" alt="" width="38" height="38" aria-hidden="true"
+                <img src="public/images/design/magazine-icon.svg" alt="" width="38" height="38" aria-hidden="true"
                   loading="lazy" draggable="false" decoding="async">
               </picture>
             </div>
@@ -387,13 +356,13 @@
           <li class="design-card">
             <div class="design-card__image">
               <picture class="design-card__image-img">
-                <img src="./public/images/design/t-shirts.webp" alt="Футболки" width="310" height="236" loading="lazy"
+                <img src="public/images/design/t-shirts.webp" alt="Футболки" width="310" height="236" loading="lazy"
                   draggable="false" decoding="async">
               </picture>
-              <img src="./public/images/design/t-shirts-bg.svg" alt="" width="267" height="301"
+              <img src="public/images/design/t-shirts-bg.svg" alt="" width="267" height="301"
                 class="design-card__image-bg" aria-hidden="true" loading="lazy" draggable="false" decoding="async">
               <picture class="design-card__image-icon">
-                <img src="./public/images/design/t-shirts-icon.svg" alt="" width="38" height="38" aria-hidden="true"
+                <img src="public/images/design/t-shirts-icon.svg" alt="" width="38" height="38" aria-hidden="true"
                   loading="lazy" draggable="false" decoding="async">
               </picture>
             </div>
@@ -405,13 +374,13 @@
           <li class="design-card">
             <div class="design-card__image">
               <picture class="design-card__image-img">
-                <img src="./public/images/design/mug.webp" alt="Кружки" width="235" height="183" loading="lazy"
+                <img src="public/images/design/mug.webp" alt="Кружки" width="235" height="183" loading="lazy"
                   draggable="false" decoding="async">
               </picture>
-              <img src="./public/images/design/t-shirts-bg.svg" alt="" width="267" height="301"
+              <img src="public/images/design/t-shirts-bg.svg" alt="" width="267" height="301"
                 class="design-card__image-bg" aria-hidden="true" loading="lazy" draggable="false" decoding="async">
               <picture class="design-card__image-icon">
-                <img src="./public/images/design/mug-icon.svg" alt="" width="38" height="38" aria-hidden="true"
+                <img src="public/images/design/mug-icon.svg" alt="" width="38" height="38" aria-hidden="true"
                   loading="lazy" draggable="false" decoding="async">
               </picture>
             </div>
@@ -423,13 +392,13 @@
           <li class="design-card">
             <div class="design-card__image">
               <picture class="design-card__image-img">
-                <img src="./public/images/design/notepad.webp" alt="Бокноты" width="187" height="231" loading="lazy"
+                <img src="public/images/design/notepad.webp" alt="Бокноты" width="187" height="231" loading="lazy"
                   draggable="false" decoding="async">
               </picture>
-              <img src="./public/images/design/notepad-bg.svg" alt="" width="370" height="217"
+              <img src="public/images/design/notepad-bg.svg" alt="" width="370" height="217"
                 class="design-card__image-bg" aria-hidden="true" loading="lazy" draggable="false" decoding="async">
               <picture class="design-card__image-icon">
-                <img src="./public/images/design/notepad-icon.svg" alt="" width="38" height="38" aria-hidden="true"
+                <img src="public/images/design/notepad-icon.svg" alt="" width="38" height="38" aria-hidden="true"
                   loading="lazy" draggable="false" decoding="async">
               </picture>
             </div>
@@ -468,12 +437,12 @@
               за 2 секунды.
             </p>
             <picture class="about-card__image">
-              <source media="(max-width:719px)" srcset="./public/images/about/design-mobile.webp" type="image/webp">
-              <img src="./public/images/about/design.webp" alt="дизайн" width="374" height="311" loading="lazy"
+              <source media="(max-width:719px)" srcset="public/images/about/design-mobile.webp" type="image/webp">
+              <img src="public/images/about/design.webp" alt="дизайн" width="374" height="311" loading="lazy"
                 draggable="false" decoding="async">
             </picture>
             <picture class="about-card__icon">
-              <img src="./public/images/about/design-icon.svg" alt="" width="30" height="30" loading="lazy"
+              <img src="public/images/about/design-icon.svg" alt="" width="30" height="30" loading="lazy"
                 draggable="false" decoding="async" aria-hidden="true">
             </picture>
           </li>
@@ -488,12 +457,12 @@
               за 2 секунды.
             </p>
             <picture class="about-card__image">
-              <source media="(max-width:719px)" srcset="./public/images/about/price-mobile.webp" type="image/webp">
-              <img src="./public/images/about/price.webp" alt="цена" width="374" height="311" loading="lazy"
+              <source media="(max-width:719px)" srcset="public/images/about/price-mobile.webp" type="image/webp">
+              <img src="public/images/about/price.webp" alt="цена" width="374" height="311" loading="lazy"
                 draggable="false" decoding="async">
             </picture>
             <picture class="about-card__icon">
-              <img src="./public/images/about/price-icon.svg" alt="" width="30" height="30" loading="lazy"
+              <img src="public/images/about/price-icon.svg" alt="" width="30" height="30" loading="lazy"
                 draggable="false" decoding="async" aria-hidden="true">
             </picture>
           </li>
@@ -508,12 +477,12 @@
               за 2 секунды.
             </p>
             <picture class="about-card__image">
-              <source media="(max-width:719px)" srcset="./public/images/about/individual-mobile.webp" type="image/webp">
-              <img src="./public/images/about/individual.webp" alt="" width="374" height="311" loading="lazy"
+              <source media="(max-width:719px)" srcset="public/images/about/individual-mobile.webp" type="image/webp">
+              <img src="public/images/about/individual.webp" alt="" width="374" height="311" loading="lazy"
                 draggable="false" decoding="async">
             </picture>
             <picture class="about-card__icon">
-              <img src="./public/images/about/individual-icon.svg" alt="" width="30" height="30" loading="lazy"
+              <img src="public/images/about/individual-icon.svg" alt="" width="30" height="30" loading="lazy"
                 draggable="false" decoding="async" aria-hidden="true">
             </picture>
           </li>
@@ -623,7 +592,7 @@
           <picture class="faq__image">
             <source media="(max-width: 1199px)"
               srcset="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7">
-            <img src="./public/images/faq/faq-img.webp" alt="парень" width="373" height="466" loading="lazy"
+            <img src="public/images/faq/faq-img.webp" alt="парень" width="373" height="466" loading="lazy"
               draggable="false" decoding="async">
           </picture>
 
@@ -633,8 +602,8 @@
             <li class="faq-item">
               <details class="faq-item__details" name="faq" open>
                 <summary class="faq-item__summary">
-                  <p class="faq-item__question">Есть ли доставка?</p>
-                  <div class="faq-item__mark"></div>
+                  <span class="faq-item__question">Есть ли доставка?</span>
+                  <span class="faq-item__mark"></span>
                 </summary>
               </details>
 
@@ -652,8 +621,8 @@
             <li class="faq-item">
               <details class="faq-item__details" name="faq">
                 <summary class="faq-item__summary">
-                  <p class="faq-item__question">Поможете с дизайном?</p>
-                  <div class="faq-item__mark"></div>
+                  <span class="faq-item__question">Поможете с дизайном?</span>
+                  <span class="faq-item__mark"></span>
                 </summary>
               </details>
 
@@ -671,8 +640,8 @@
             <li class="faq-item">
               <details class="faq-item__details" name="faq">
                 <summary class="faq-item__summary">
-                  <p class="faq-item__question">Как отправить макет?</p>
-                  <div class="faq-item__mark"></div>
+                  <span class="faq-item__question">Как отправить макет?</span>
+                  <span class="faq-item__mark"></span>
                 </summary>
               </details>
 
@@ -690,8 +659,8 @@
             <li class="faq-item">
               <details class="faq-item__details" name="faq">
                 <summary class="faq-item__summary">
-                  <p class="faq-item__question">Как быстро будет готово?</p>
-                  <div class="faq-item__mark"></div>
+                  <span class="faq-item__question">Как быстро будет готово?</span>
+                  <span class="faq-item__mark"></span>
                 </summary>
               </details>
 
@@ -709,8 +678,8 @@
             <li class="faq-item">
               <details class="faq-item__details" name="faq">
                 <summary class="faq-item__summary">
-                  <p class="faq-item__question">Сколько стоит печать?</p>
-                  <div class="faq-item__mark"></div>
+                  <span class="faq-item__question">Сколько стоит печать?</span>
+                  <span class="faq-item__mark"></span>
                 </summary>
               </details>
 
@@ -740,7 +709,7 @@
           <h2 class="consultation__title">Остались вопросы? Оставьте заявку на консультацию!</h2>
           <p class="consultation__description">Заполните форму и наш специалист перезвонит вам через 15 минут!</p>
 
-          <form action="https://formsubmit.co/f68727b86c19f77c00ac1fd3deecda87" method="POST" class="consultation__form"
+          <form action="https://formsubmit.co/a.g.a.g.d@yandex.ru" method="POST" class="consultation__form"
             id="consultation-form">
             <input type="text" id="name" name="Имя" placeholder="Имя" autocomplete="given-name"
               class="consultation__form-input">
@@ -760,15 +729,15 @@
           <picture class="consultation__image">
             <source media="(max-width: 719px)"
               srcset="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7">
-            <source media="(max-width: 1199px)" srcset="./public/images/consultation/consultation-img-tablet.webp"
+            <source media="(max-width: 1199px)" srcset="public/images/consultation/consultation-img-tablet.webp"
               type="image/webp" width="314" height="356">
-            <img src="./public/images/consultation/consultation-img.webp" alt="Продукция" width="441" height="417"
+            <img src="public/images/consultation/consultation-img.webp" alt="Продукция" width="441" height="417"
               loading="lazy" draggable="false" decoding="async">
           </picture>
           <picture class="consultation__bg">
-            <source media="(max-width: 719px)" srcset="./public/images/consultation/consultation-bg-mobile.svg">
-            <source media="(max-width: 1199px)" srcset="./public/images/consultation/consultation-bg-tablet.svg">
-            <img src="./public/images/consultation/consultation-bg.svg" alt="" width="1200" height="417" loading="lazy"
+            <source media="(max-width: 719px)" srcset="public/images/consultation/consultation-bg-mobile.svg">
+            <source media="(max-width: 1199px)" srcset="public/images/consultation/consultation-bg-tablet.svg">
+            <img src="public/images/consultation/consultation-bg.svg" alt="" width="1200" height="417" loading="lazy"
               draggable="false" decoding="async" aria-hidden="true">
           </picture>
 
@@ -793,11 +762,11 @@
 
         <div class="reviews__slider-controls">
           <button type="button" aria-label="Назад" class="reviews__slider-prev" disabled>
-            <img src="./public/images/common/arrow.svg" alt="" width="22" height="22" loading="lazy" decoding="async"
+            <img src="public/images/common/arrow.svg" alt="" width="22" height="22" loading="lazy" decoding="async"
               aria-hidden="true">
           </button>
           <button type="button" aria-label="Вперед" class="reviews__slider-next">
-            <img src="./public/images/common/arrow.svg" alt="" width="22" height="22" loading="lazy" decoding="async"
+            <img src="public/images/common/arrow.svg" alt="" width="22" height="22" loading="lazy" decoding="async"
               aria-hidden="true">
           </button>
         </div>
@@ -815,19 +784,19 @@
                   et dolore magna aliqua.
                 </p>
 
-                <img src="./public/images/common/quotes.svg" alt="" width="32" height="26" loading="lazy"
+                <img src="public/images/common/quotes.svg" alt="" width="32" height="26" loading="lazy"
                   draggable="false" decoding="async" aria-hidden="true" class="reviews-card__quotes">
 
                 <div class="reviews-card__stars">
-                  <img src="./public/images/common/star.svg" alt="" width="17" height="16" loading="lazy"
+                  <img src="public/images/common/star.svg" alt="" width="17" height="16" loading="lazy"
                     draggable="false" decoding="async" aria-hidden="true">
-                  <img src="./public/images/common/star.svg" alt="" width="17" height="16" loading="lazy"
+                  <img src="public/images/common/star.svg" alt="" width="17" height="16" loading="lazy"
                     draggable="false" decoding="async" aria-hidden="true">
-                  <img src="./public/images/common/star.svg" alt="" width="17" height="16" loading="lazy"
+                  <img src="public/images/common/star.svg" alt="" width="17" height="16" loading="lazy"
                     draggable="false" decoding="async" aria-hidden="true">
-                  <img src="./public/images/common/star.svg" alt="" width="17" height="16" loading="lazy"
+                  <img src="public/images/common/star.svg" alt="" width="17" height="16" loading="lazy"
                     draggable="false" decoding="async" aria-hidden="true">
-                  <img src="./public/images/common/star.svg" alt="" width="17" height="16" loading="lazy"
+                  <img src="public/images/common/star.svg" alt="" width="17" height="16" loading="lazy"
                     draggable="false" decoding="async" aria-hidden="true">
                 </div>
               </div>
@@ -842,19 +811,19 @@
                   et dolore magna aliqua.
                 </p>
 
-                <img src="./public/images/common/quotes.svg" alt="" width="32" height="26" loading="lazy"
+                <img src="public/images/common/quotes.svg" alt="" width="32" height="26" loading="lazy"
                   draggable="false" decoding="async" aria-hidden="true" class="reviews-card__quotes">
 
                 <div class="reviews-card__stars">
-                  <img src="./public/images/common/star.svg" alt="" width="17" height="16" loading="lazy"
+                  <img src="public/images/common/star.svg" alt="" width="17" height="16" loading="lazy"
                     draggable="false" decoding="async" aria-hidden="true">
-                  <img src="./public/images/common/star.svg" alt="" width="17" height="16" loading="lazy"
+                  <img src="public/images/common/star.svg" alt="" width="17" height="16" loading="lazy"
                     draggable="false" decoding="async" aria-hidden="true">
-                  <img src="./public/images/common/star.svg" alt="" width="17" height="16" loading="lazy"
+                  <img src="public/images/common/star.svg" alt="" width="17" height="16" loading="lazy"
                     draggable="false" decoding="async" aria-hidden="true">
-                  <img src="./public/images/common/star.svg" alt="" width="17" height="16" loading="lazy"
+                  <img src="public/images/common/star.svg" alt="" width="17" height="16" loading="lazy"
                     draggable="false" decoding="async" aria-hidden="true">
-                  <img src="./public/images/common/star.svg" alt="" width="17" height="16" loading="lazy"
+                  <img src="public/images/common/star.svg" alt="" width="17" height="16" loading="lazy"
                     draggable="false" decoding="async" aria-hidden="true">
                 </div>
               </div>
@@ -869,19 +838,19 @@
                   et dolore magna aliqua.
                 </p>
 
-                <img src="./public/images/common/quotes.svg" alt="" width="32" height="26" loading="lazy"
+                <img src="public/images/common/quotes.svg" alt="" width="32" height="26" loading="lazy"
                   draggable="false" decoding="async" aria-hidden="true" class="reviews-card__quotes">
 
                 <div class="reviews-card__stars">
-                  <img src="./public/images/common/star.svg" alt="" width="17" height="16" loading="lazy"
+                  <img src="public/images/common/star.svg" alt="" width="17" height="16" loading="lazy"
                     draggable="false" decoding="async" aria-hidden="true">
-                  <img src="./public/images/common/star.svg" alt="" width="17" height="16" loading="lazy"
+                  <img src="public/images/common/star.svg" alt="" width="17" height="16" loading="lazy"
                     draggable="false" decoding="async" aria-hidden="true">
-                  <img src="./public/images/common/star.svg" alt="" width="17" height="16" loading="lazy"
+                  <img src="public/images/common/star.svg" alt="" width="17" height="16" loading="lazy"
                     draggable="false" decoding="async" aria-hidden="true">
-                  <img src="./public/images/common/star.svg" alt="" width="17" height="16" loading="lazy"
+                  <img src="public/images/common/star.svg" alt="" width="17" height="16" loading="lazy"
                     draggable="false" decoding="async" aria-hidden="true">
-                  <img src="./public/images/common/star.svg" alt="" width="17" height="16" loading="lazy"
+                  <img src="public/images/common/star.svg" alt="" width="17" height="16" loading="lazy"
                     draggable="false" decoding="async" aria-hidden="true">
                 </div>
               </div>
@@ -896,19 +865,19 @@
                   et dolore magna aliqua.
                 </p>
 
-                <img src="./public/images/common/quotes.svg" alt="" width="32" height="26" loading="lazy"
+                <img src="public/images/common/quotes.svg" alt="" width="32" height="26" loading="lazy"
                   draggable="false" decoding="async" aria-hidden="true" class="reviews-card__quotes">
 
                 <div class="reviews-card__stars">
-                  <img src="./public/images/common/star.svg" alt="" width="17" height="16" loading="lazy"
+                  <img src="public/images/common/star.svg" alt="" width="17" height="16" loading="lazy"
                     draggable="false" decoding="async" aria-hidden="true">
-                  <img src="./public/images/common/star.svg" alt="" width="17" height="16" loading="lazy"
+                  <img src="public/images/common/star.svg" alt="" width="17" height="16" loading="lazy"
                     draggable="false" decoding="async" aria-hidden="true">
-                  <img src="./public/images/common/star.svg" alt="" width="17" height="16" loading="lazy"
+                  <img src="public/images/common/star.svg" alt="" width="17" height="16" loading="lazy"
                     draggable="false" decoding="async" aria-hidden="true">
-                  <img src="./public/images/common/star.svg" alt="" width="17" height="16" loading="lazy"
+                  <img src="public/images/common/star.svg" alt="" width="17" height="16" loading="lazy"
                     draggable="false" decoding="async" aria-hidden="true">
-                  <img src="./public/images/common/star.svg" alt="" width="17" height="16" loading="lazy"
+                  <img src="public/images/common/star.svg" alt="" width="17" height="16" loading="lazy"
                     draggable="false" decoding="async" aria-hidden="true">
                 </div>
               </div>
@@ -941,7 +910,7 @@
           <a href="./#footer" class="logo logo--alt">
             <div class="logo-icon">
               <svg width="65" height="64" fill="#e53945">
-                <use href="#logo"></use>
+                <use href="public/images/common/sprites.svg#logo"></use>
               </svg>
             </div>
             <div>
@@ -1005,12 +974,12 @@
             <p class="footer__contacts-title">Контакты</p>
 
             <a href="tel:+70000000000" class="footer__contacts-phone">
-              <img src="./public/images/common/call.svg" alt="" width="19" height="19" loading="lazy" draggable="false"
+              <img src="public/images/common/call.svg" alt="" width="19" height="19" loading="lazy" draggable="false"
                 decoding="async" aria-hidden="true">
               <span>+7 (000) 000-00-00</span>
             </a>
             <a href="mailto:a.g.a.g.d@yandex.ru" class="footer__contacts-mail">
-              <img src="./public/images/common/mail.svg" alt="" width="19" height="19" loading="lazy" draggable="false"
+              <img src="public/images/common/mail.svg" alt="" width="19" height="19" loading="lazy" draggable="false"
                 decoding="async" aria-hidden="true">
               <span>a.g.a.g.d@yandex.ru</span>
             </a>
@@ -1018,12 +987,12 @@
             <div class="footer__contacts-socilas">
               <a href="./#footer" class="footer__contacts-max" aria-label="MAX">
                 <svg width="23" height="22" fill="#313a45">
-                  <use href="#icon-max"></use>
+                  <use href="public/images/common/sprites.svg#icon-max"></use>
                 </svg>
               </a>
               <a href="./#footer" class="footer__contacts-tg" aria-label="Telegram">
                 <svg width="21" height="21" fill="#313a45">
-                  <use href="#icon-tg"></use>
+                  <use href="public/images/common/sprites.svg#icon-tg"></use>
                 </svg>
               </a>
             </div>
@@ -1043,7 +1012,7 @@
 
 
   <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
-  <script type="module" src="main.js"></script>
+  <script type="module" src="/js/main.js"></script>
 </body>
 
 </html>

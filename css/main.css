@@ -178,35 +178,35 @@ img {
    ╚══════════════════════════════════════════════════════════════╝ */
 @font-face {
   font-family: "Gilroy";
-  src: url("../public/fonts/Gilroy-Regular.woff2") format("woff2");
+  src: url("/public/fonts/Gilroy-Regular.woff2") format("woff2");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
   font-family: "Gilroy";
-  src: url("../public/fonts/Gilroy-Medium.woff2") format("woff2");
+  src: url("/public/fonts/Gilroy-Medium.woff2") format("woff2");
   font-weight: 500;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
   font-family: "Gilroy";
-  src: url("../public/fonts/Gilroy-SemiBold.woff2") format("woff2");
+  src: url("/public/fonts/Gilroy-SemiBold.woff2") format("woff2");
   font-weight: 600;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
   font-family: "Gilroy";
-  src: url("../public/fonts/Gilroy-Bold.woff2") format("woff2");
+  src: url("/public/fonts/Gilroy-Bold.woff2") format("woff2");
   font-weight: 700;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
   font-family: "Gilroy";
-  src: url("../public/fonts/Gilroy-ExtraBold.woff2") format("woff2");
+  src: url("/public/fonts/Gilroy-ExtraBold.woff2") format("woff2");
   font-weight: 800;
   font-style: normal;
   font-display: swap;
@@ -320,7 +320,7 @@ a,
 button,
 summary {
   cursor:
-    url("/images/common/cursor.svg") 2 2,
+    url("/public/images/common/cursor.svg") 2 2,
     pointer;
 }
 
@@ -428,6 +428,9 @@ summary {
   text-decoration: underline;
 }
 
+/* ╔══════════════════════════════════════════════════════════════╗
+   ║                            HEADER                            ║
+   ╚══════════════════════════════════════════════════════════════╝ */
 .header {
   width: 100%;
   position: absolute;
@@ -539,6 +542,9 @@ summary {
   color: var(--color-red);
 }
 
+/* ═══════════════════════════════════╗
+   HEADER / tablet                    ║
+   ═══════════════════════════════════╝ */
 @media (width <= 74.99875rem) {
   .header {
     top: 0.9375rem;
@@ -721,6 +727,9 @@ summary {
     text-decoration: underline;
   }
 }
+/* ═══════════════════════════════════╗
+   HEADER / mobile                    ║
+   ═══════════════════════════════════╝ */
 @media (width <= 44.99875rem) {
   .header {
     top: 0.625rem;
@@ -801,6 +810,9 @@ summary {
     font-size: 0.8125rem;
   }
 }
+/* ╔══════════════════════════════════════════════════════════════╗
+   ║                            HERO                              ║
+   ╚══════════════════════════════════════════════════════════════╝ */
 .hero {
   padding-top: 9.375rem;
 }
@@ -982,6 +994,9 @@ summary {
   text-decoration: underline;
 }
 
+/* ═══════════════════════════════════╗
+   HERO / tablet                      ║
+   ═══════════════════════════════════╝ */
 @media (width <= 74.99875rem) {
   .hero {
     padding-top: 4.25rem;
@@ -1067,6 +1082,9 @@ summary {
     text-decoration: underline;
   }
 }
+/* ═══════════════════════════════════╗
+   HERO / mobile                      ║
+   ═══════════════════════════════════╝ */
 @media (width <= 44.99875rem) {
   .hero {
     padding-top: 3.625rem;
@@ -1147,6 +1165,9 @@ summary {
     translate: -0.625rem 0.25rem;
   }
 }
+/* ╔══════════════════════════════════════════════════════════════╗
+   ║                        DESIGN                                ║
+   ╚══════════════════════════════════════════════════════════════╝ */
 .design {
   padding-top: 3.75rem;
 }
@@ -1235,6 +1256,9 @@ summary {
   color: var(--color-red);
 }
 
+/* ═══════════════════════════════════╗
+   DESIGN / tablet                    ║
+   ═══════════════════════════════════╝ */
 @media (width <= 74.99875rem) {
   .design {
     padding-top: 3.125rem;
@@ -1284,6 +1308,9 @@ summary {
     font-size: 0.875rem;
   }
 }
+/* ═══════════════════════════════════╗
+   DESIGN / mobile                    ║
+   ═══════════════════════════════════╝ */
 @media (width <= 44.99875rem) {
   .design {
     padding-top: 2.625rem;
@@ -1299,6 +1326,9 @@ summary {
     gap: 1.25rem;
   }
 }
+/* ╔══════════════════════════════════════════════════════════════╗
+   ║                           ABOUT                              ║
+   ╚══════════════════════════════════════════════════════════════╝ */
 .about {
   padding-top: 3.75rem;
 }
@@ -1384,6 +1414,9 @@ summary {
   width: 1.875rem;
 }
 
+/* ═══════════════════════════════════╗
+   ABOUT / tablet                     ║
+   ═══════════════════════════════════╝ */
 @media (width <= 74.99875rem) {
   .about {
     padding-top: 3.125rem;
@@ -1435,6 +1468,9 @@ summary {
     width: 1.25rem;
   }
 }
+/* ═══════════════════════════════════╗
+   ABOUT / mobile                     ║
+   ═══════════════════════════════════╝ */
 @media (width <= 44.99875rem) {
   .about {
     padding-top: 2.625rem;
@@ -1479,6 +1515,9 @@ summary {
     width: 1.5625rem;
   }
 }
+/* ╔══════════════════════════════════════════════════════════════╗
+   ║                           STAGES                             ║
+   ╚══════════════════════════════════════════════════════════════╝ */
 .stages {
   padding-top: 3.75rem;
 }
@@ -1596,6 +1635,9 @@ summary {
   color: rgba(49, 58, 69, 0.7);
 }
 
+/* ═══════════════════════════════════╗
+   STAGES / tablet                    ║
+   ═══════════════════════════════════╝ */
 @media (width <= 74.99875rem) {
   .stages {
     padding-top: 3.125rem;
@@ -1681,6 +1723,9 @@ summary {
     font-size: 0.9375rem;
   }
 }
+/* ═══════════════════════════════════╗
+   STAGES / mobile                    ║
+   ═══════════════════════════════════╝ */
 @media (width <= 44.99875rem) {
   .stages {
     padding-top: 2.5rem;
@@ -1735,6 +1780,9 @@ summary {
     z-index: -1;
   }
 }
+/* ╔══════════════════════════════════════════════════════════════╗
+   ║                        FAQ                                   ║
+   ╚══════════════════════════════════════════════════════════════╝ */
 .faq {
   padding-top: 3.75rem;
 }
@@ -1835,6 +1883,9 @@ summary {
   color: rgba(49, 58, 69, 0.7);
 }
 
+/* ═══════════════════════════════════╗
+   FAQ / tablet                       ║
+   ═══════════════════════════════════╝ */
 @media (width <= 74.99875rem) {
   .faq {
     padding-top: 2.875rem;
@@ -1882,6 +1933,9 @@ summary {
     font-size: 0.875rem;
   }
 }
+/* ═══════════════════════════════════╗
+   FAQ / mobile                       ║
+   ═══════════════════════════════════╝ */
 @media (width <= 44.99875rem) {
   .faq {
     padding-top: 2.5rem;
@@ -1923,6 +1977,9 @@ summary {
     font-size: 0.875rem;
   }
 }
+/* ╔══════════════════════════════════════════════════════════════╗
+   ║                        CONSULTATION                          ║
+   ╚══════════════════════════════════════════════════════════════╝ */
 .consultation {
   padding-top: 3.125rem;
 }
@@ -2015,6 +2072,9 @@ summary {
   inset: 0;
 }
 
+/* ═══════════════════════════════════╗
+   CONSULTATION / tablet              ║
+   ═══════════════════════════════════╝ */
 @media (width <= 74.99875rem) {
   .consultation {
     padding-top: 2.875rem;
@@ -2071,6 +2131,9 @@ summary {
     bottom: 0;
   }
 }
+/* ═══════════════════════════════════╗
+   CONSULTATION / mobile              ║
+   ═══════════════════════════════════╝ */
 @media (width <= 44.99875rem) {
   .consultation {
     padding-top: 2.25rem;
@@ -2130,6 +2193,9 @@ summary {
     object-fit: cover;
   }
 }
+/* ╔══════════════════════════════════════════════════════════════╗
+   ║                           REVIEWS                            ║
+   ╚══════════════════════════════════════════════════════════════╝ */
 .reviews {
   padding-top: 3.75rem;
 }
@@ -2232,6 +2298,9 @@ summary {
   gap: 0.3125rem;
 }
 
+/* ═══════════════════════════════════╗
+   REVIEWS / tablet                   ║
+   ═══════════════════════════════════╝ */
 @media (width <= 74.99875rem) {
   .reviews {
     padding-top: 3.125rem;
@@ -2286,6 +2355,9 @@ summary {
     margin-top: 0.3125rem;
   }
 }
+/* ═══════════════════════════════════╗
+   REVIEWS / mobile                   ║
+   ═══════════════════════════════════╝ */
 @media (width <= 44.99875rem) {
   .reviews {
     padding-top: 2.625rem;
@@ -2332,6 +2404,9 @@ summary {
     gap: 0.5rem;
   }
 }
+/* ╔══════════════════════════════════════════════════════════════╗
+   ║                        FOOTER                                ║
+   ╚══════════════════════════════════════════════════════════════╝ */
 .footer {
   margin-top: 6.25rem;
   padding-top: 2.625rem;
@@ -2432,6 +2507,9 @@ summary {
   color: rgba(255, 255, 255, 0.7);
 }
 
+/* ═══════════════════════════════════╗
+   FOOTER / tablet                    ║
+   ═══════════════════════════════════╝ */
 @media (width <= 74.99875rem) {
   .footer {
     margin-top: 4.875rem;
@@ -2495,6 +2573,9 @@ summary {
     font-size: 2.0625rem;
   }
 }
+/* ═══════════════════════════════════╗
+   FOOTER / mobile                    ║
+   ═══════════════════════════════════╝ */
 @media (width <= 44.99875rem) {
   .footer {
     margin-top: 4.875rem;
